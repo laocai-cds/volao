@@ -37,3 +37,6 @@
  html body #overview .ovhead p.eyebrow #heroDate{padding-left:9px!important}
  html body #overview .ovhead p.eyebrow .eb-star{width:18px!important;height:18px!important;font-size:10px!important;flex:none!important}
 }
+/* % hai số thập phân trong vòng Top 3: thu chữ cho vừa lòng vòng */
+html body #podium .rg i{font-size:11.5px!important;letter-spacing:-.3px!important}
+@media(max-width:600px){html body #podium .rg i{font-size:12px!important}}
